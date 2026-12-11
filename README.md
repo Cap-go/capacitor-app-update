@@ -164,6 +164,28 @@ The `example-app/` folder is linked via `file:..` for validating native wiring d
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-updater`](https://github.com/Cap-go/capacitor-updater) ([docs](https://capgo.app/docs/)) — Need more than native Play Store / App Store updates? `@capgo/capacitor-updater` includes the same native store update APIs (`getAppUpdateInfo`, `performImmediateUpdate`, `startFlexibleUpdate`) plus instant OTA Live Updates for JS/HTML/CSS, channels, rollbacks, and delta updates.
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-native-market`](https://github.com/Cap-go/capacitor-native-market) ([docs](https://capgo.app/docs/plugins/native-market/)) — Focused alternative if you only need Opening Google Play Store and Apple App Store app listings (`openAppStore` in `app-update` vs `openStoreListing` + `openDevPage`/`openCollection`/`search` in `native-market`). Lightweight store deep-linking plugin (including developer pages, collections, and store search) with zero Play In-App Update SDK dependency.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-in-app-review`](https://github.com/Cap-go/capacitor-in-app-review) ([docs](https://capgo.app/docs/plugins/in-app-review/)) — Native in-app rating & review prompt (`SKStoreReviewController` / Play In-App Review) without leaving the app. Use instead of deep-linking users out to the store listing via `capacitor-native-market`.
+- [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Google Play Inline Install bottom-sheet overlay to install promoted apps without leaving your app (Android). In-app Play Store install sheet alternative to redirecting externally via `capacitor-native-market`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getAppUpdateInfo(...)`](#getappupdateinfo)
