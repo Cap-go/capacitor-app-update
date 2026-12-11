@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-app-update</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-app-update</h1>
+      <p class="lead">Test native Google Play In-App Updates and Apple App Store update checks.</p>
+
+      <label for="country-input">App Store country (iOS, optional)</label>
+      <input id="country-input" type="text" placeholder="US" />
+
+      <label for="app-id-input">App Store ID / Android package override (optional)</label>
+      <input id="app-id-input" type="text" placeholder="1234567890" />
+
+      <div class="actions">
+        <button id="get-update-info">Get update info</button>
+        <button id="open-store">Open app store</button>
+        <button id="immediate-update">Perform immediate update</button>
+        <button id="flexible-update">Start flexible update</button>
+        <button id="complete-flexible">Complete flexible update</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
