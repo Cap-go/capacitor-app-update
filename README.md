@@ -162,8 +162,6 @@ if (info.updateAvailability === AppUpdateAvailability.UPDATE_AVAILABLE && info.f
 
 The `example-app/` folder is linked via `file:..` for validating native wiring during development.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -185,6 +183,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Google Play Inline Install bottom-sheet overlay to install promoted apps without leaving your app (Android). In-app Play Store install sheet alternative to redirecting externally via `capacitor-native-market`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
