@@ -181,7 +181,6 @@ If you only need one isolated capability from this plugin without the full featu
 
 - [`@capgo/capacitor-in-app-review`](https://github.com/Cap-go/capacitor-in-app-review) ([docs](https://capgo.app/docs/plugins/in-app-review/)) — Native in-app rating & review prompt (`SKStoreReviewController` / Play In-App Review) without leaving the app. Use instead of deep-linking users out to the store listing via `capacitor-native-market`.
 - [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Google Play Inline Install bottom-sheet overlay to install promoted apps without leaving your app (Android). In-app Play Store install sheet alternative to redirecting externally via `capacitor-native-market`.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
