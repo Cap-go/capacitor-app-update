@@ -3,7 +3,7 @@ import Capacitor
 
 @objc(AppUpdatePlugin)
 public class AppUpdatePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
     public let identifier = "AppUpdatePlugin"
     public let jsName = "AppUpdate"
     public let pluginMethods: [CAPPluginMethod] = [
